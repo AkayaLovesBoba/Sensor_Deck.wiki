@@ -10,8 +10,10 @@ _caption: right hand side of the window, under download options, click Win 10 an
 
 Click the "Just Download" button
 
-That should cause a download to start, and you should click open file.
+That should cause a download to start in the top right hand corner of the window.
 
-Wait for it to stop downloading, and click finish.
+When you're done, click open file.
+
+Wait for it to stop downloading, and click finish and open.
 
 You're done downloading the Arduino IDE!
