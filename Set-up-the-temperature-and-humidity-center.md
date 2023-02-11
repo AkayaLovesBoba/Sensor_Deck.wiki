@@ -32,11 +32,14 @@ Select the grove temperature and humidity sensor zip file. Please note that unle
 
 Go back to the Include Library tab from Sketch at the top of the file
 
-![Zip download for temp humi](https://user-images.githubusercontent.com/86013420/218243485-ab7f9eb9-80dd-46ad-a0f6-ae64abfdf582.png)
+![Include library 2 for temp humi](https://user-images.githubusercontent.com/86013420/218243795-888315c8-7594-4c67-ada6-1cafd4eb2df6.png)
 
 Click on Grove Temperature and humidity sensor under Contributed libraries
 
 ![Grove temp and humi under contributed ](https://user-images.githubusercontent.com/86013420/218243597-11810ff7-2d20-4dc7-91e0-93275ba18bcc.png)
 
-Then use my code at
+Insert my code at:
 
+https://github.com/AkayaLovesBoba/Sensor_Deck/blob/main/Temperature%20and%20Humidity%20Sensor.ino
+
+You should be good to go!
